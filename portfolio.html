@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio &amp; Gallery — Photo Studio</title>
+  <meta name="description" content="Explore Photo Studio's curated portfolio across weddings, portraits, events, fashion, products, and family photography.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-logo" aria-label="Photo Studio Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3.5"/><path d="M12 3v3M21 12h-3M12 21v-3M3 12h3"/></svg>
+        </span>
+        <span>Photo Studio</span>
+      </a>
+      <nav class="nav-desktop" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+          <li class="nav-item"><a href="portfolio.html" class="nav-link is-active" aria-current="page">Portfolio</a></li>
+          <li class="nav-item nav-item--has-dropdown">
+            <button type="button" class="nav-link" aria-expanded="false" aria-haspopup="true">Services
+              <svg class="nav-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 9l6 6 6-6"></path></svg>
+            </button>
+            <div class="nav-dropdown" role="menu">
+              <a href="services.html" role="menuitem">All Photography Services</a>
+              <div class="nav-dropdown__divider"></div>
+              <a href="wedding-photography.html" role="menuitem">Wedding Photography</a>
+              <a href="portrait-photography.html" role="menuitem">Portrait Photography</a>
+              <a href="event-photography.html" role="menuitem">Event Photography</a>
+              <a href="product-photography.html" role="menuitem">Product Photography</a>
+              <div class="nav-dropdown__divider"></div>
+              <a href="packages.html" role="menuitem">Packages &amp; Pricing</a>
+            </div>
+          </li>
+          <li class="nav-item nav-item--has-dropdown">
+            <button type="button" class="nav-link" aria-expanded="false" aria-haspopup="true">About
+              <svg class="nav-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 9l6 6 6-6"></path></svg>
+            </button>
+            <div class="nav-dropdown" role="menu">
+              <a href="about.html" role="menuitem">About Studio</a>
+              <a href="contact.html" role="menuitem">Contact</a>
+              <a href="faq.html" role="menuitem">FAQ</a>
+            </div>
+          </li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <a href="booking.html" class="btn btn--primary btn--sm">Book a Session</a>
+        <button type="button" class="menu-toggle" aria-label="Toggle mobile menu" aria-expanded="false" aria-controls="mobile-drawer">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"></path></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div id="mobile-drawer" class="mobile-drawer" aria-hidden="true">
+    <nav aria-label="Mobile Navigation">
+      <div class="mobile-nav-list">
+        <a href="index.html" class="mobile-nav-link">Home</a>
+        <a href="portfolio.html" class="mobile-nav-link">Portfolio</a>
+        <a href="services.html" class="mobile-nav-link">Photography Services</a>
+        <div class="mobile-sublinks">
+          <a href="wedding-photography.html">Wedding Photography</a>
+          <a href="portrait-photography.html">Portrait Photography</a>
+          <a href="event-photography.html">Event Photography</a>
+          <a href="product-photography.html">Product Photography</a>
+          <a href="packages.html">Packages &amp; Pricing</a>
+        </div>
+        <a href="about.html" class="mobile-nav-link">About Studio</a>
+        <a href="contact.html" class="mobile-nav-link">Contact</a>
+        <a href="faq.html" class="mobile-nav-link">FAQ</a>
+      </div>
+      <a href="booking.html" class="btn btn--primary" style="width: 100%;">Book a Session</a>
+    </nav>
+  </div>
+
+  <main id="main-content">
+    <section class="page-hero">
+      <div class="container page-hero__inner">
+        <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html">Home</a> <span>/</span> <span>Portfolio</span></nav>
+        <h1 class="page-hero__title">Portfolio &amp; Gallery</h1>
+        <p class="page-hero__lead">Browse curated frames across Weddings, Portraits, Events, Fashion, Products, and Family. Click any card to launch the interactive lightbox.</p>
+      </div>
+    </section>
+
+    <section class="section section--dark">
+      <div class="container">
+        <div class="filter-bar" role="group" aria-label="Filter portfolio by category">
+          <button type="button" class="filter-btn is-active" data-filter="all" aria-pressed="true">All</button>
+          <button type="button" class="filter-btn" data-filter="weddings" aria-pressed="false">Weddings</button>
+          <button type="button" class="filter-btn" data-filter="portraits" aria-pressed="false">Portraits</button>
+          <button type="button" class="filter-btn" data-filter="events" aria-pressed="false">Events</button>
+          <button type="button" class="filter-btn" data-filter="fashion" aria-pressed="false">Fashion</button>
+          <button type="button" class="filter-btn" data-filter="products" aria-pressed="false">Products</button>
+          <button type="button" class="filter-btn" data-filter="family" aria-pressed="false">Family</button>
+        </div>
+
+        <div class="gallery-grid">
+          <div class="gallery-item" tabindex="0" role="button" data-category="weddings" data-category-label="Weddings" data-title="Manor Window Bridal Light" data-full="assets/images/Bride_standing_by_manor_window_d39dfde9.png">
+            <div class="gallery-item__media"><img class="img-pos-top" src="assets/images/Bride_standing_by_manor_window_d39dfde9.png" alt="Bride standing by manor window" loading="lazy"></div>
+            <div class="gallery-item__caption"><span class="gallery-item__cat">Weddings</span><h2 class="gallery-item__title">Manor Window Bridal Light</h2></div>
+          </div>
+
+          <div class="gallery-item" tabindex="0" role="button" data-category="weddings" data-category-label="Weddings" data-title="Behind the Veil Studio Prep" data-full="assets/images/Photographer_shooting_in_profess…_144fca85.png">
+            <div class="gallery-item__media"><img src="assets/images/Photographer_shooting_in_profess…_144fca85.png" alt="Editorial studio session" loading="lazy"></div>
+            <div class="gallery-item__caption"><span class="gallery-item__cat">Weddings</span><h2 class="gallery-item__title">Editorial Studio Prep</h2></div>
+          </div>
+
+          <div class="gallery-item" tabindex="0" role="button" data-category="portraits" data-category-label="Portraits" data-title="Rembrandt Key Light Study" data-full="assets/images/Man_posing_in_studio_portrait_37011f17.png">
+            <div class="gallery-item__media"><img class="img-pos-top" src="assets/images/Man_posing_in_studio_portrait_37011f17.png" alt="Man posing in studio portrait" loading="lazy"></div>
+            <div class="gallery-item__caption"><span class="gallery-item__cat">Portraits</span><h2 class="gallery-item__title">Rembrandt Key Light Study</h2></div>
+          </div>
+
+          <div class="gallery-item" tabindex="0" role="button" data-category="portraits" data-category-label="Portraits" data-title="Classic Studio Character" data-full="assets/images/Woman_posing_on_wooden_stool_2ccd9af3.png">
+            <div class="gallery-item__media"><img class="img-pos-top" src="assets/images/Woman_posing_on_wooden_stool_2ccd9af3.png" alt="Woman posing on wooden stool" loading="lazy"></div>
+            <div class="gallery-item__caption"><span class="gallery-item__cat">Portraits</span><h2 class="gallery-item__title">Classic Studio Character</h2></div>
+          </div>
+
+          <div class="gallery-item" tabindex="0" role="button" data-category="portraits" data-category-label="Portraits" data-title="Executive Leadership Portrait" data-full="assets/images/Executive_standing_in_modern_office_c9fc7197.png">
+            <div class="gallery-item__media"><img class="img-pos-top" src="assets/images/Executive_standing_in_modern_office_c9fc7197.png" alt="Executive standing in modern office" loading="lazy"></div>
+            <div class="gallery-item__caption"><span class="gallery-item__cat">Portraits</span><h2 class="gallery-item__title">Executive Leadership Portrait</h2></div>
+          </div>
+
+          <div class="gallery-item" tabindex="0" role="button" data-category="events" data-category-label="Events" data-title="Art Gallery Launch Evening" data-full="assets/images/Guests_mingling_at_art_gallery_568aa46a.png">
+            <div class="gallery-item__media"><img src="assets/images/Guests_mingling_at_art_gallery_568aa46a.png" alt="Guests mingling at art gallery" loading="lazy"></div>
+            <div class="gallery-item__caption"><span class="gallery-item__cat">Events</span><h2 class="gallery-item__title">Art Gallery Launch Evening</h2></div>
+          </div>
+
+          <div class="gallery-item" tabindex="0" role="button" data-category="events" data-category-label="Events" data-title="Candlelit Birthday Dinner" data-full="assets/images/Friends_celebrating_birthday_at_…_5cbc9564.png">
+            <div class="gallery-item__media"><img src="assets/images/Friends_celebrating_birthday_at_…_5cbc9564.png" alt="Friends celebrating birthday at dusk" loading="lazy"></div>
+            <div class="gallery-item__caption"><span class="gallery-item__cat">Events</span><h2 class="gallery-item__title">Candlelit Birthday Dinner</h2></div>
+          </div>
+
+          <div class="gallery-item" tabindex="0" role="button" data-category="fashion" data-category-label="Fashion" data-title="Tailored Editorial Silhouette" data-full="assets/images/Woman_posing_on_wooden_stool_2ccd9af3.png">
+            <div class="gallery-item__media"><img class="img-pos-top" src="assets/images/Woman_posing_on_wooden_stool_2ccd9af3.png" alt="Fashion editorial studio sitting" loading="lazy"></div>
+            <div class="gallery-item__caption"><span class="gallery-item__cat">Fashion</span><h2 class="gallery-item__title">Tailored Editorial Silhouette</h2></div>
+          </div>
+
+          <div class="gallery-item" tabindex="0" role="button" data-category="fashion" data-category-label="Fashion" data-title="Monochrome Rim Light Study" data-full="assets/images/Man_posing_in_studio_portrait_37011f17.png">
+            <div class="gallery-item__media"><img class="img-pos-top" src="assets/images/Man_posing_in_studio_portrait_37011f17.png" alt="High contrast fashion studio portrait" loading="lazy"></div>
+            <div class="gallery-item__caption"><span class="gallery-item__cat">Fashion</span><h2 class="gallery-item__title">Monochrome Rim Light Study</h2></div>
+          </div>
+
+          <div class="gallery-item" tabindex="0" role="button" data-category="products" data-category-label="Products" data-title="Handcrafted Mechanical Timepiece" data-full="assets/images/Handcrafted_mechanical_wristwatc…_2f1eec3a.png">
+            <div class="gallery-item__media"><img src="assets/images/Handcrafted_mechanical_wristwatc…_2f1eec3a.png" alt="Handcrafted mechanical wristwatch on limestone pedestal" loading="lazy"></div>
+            <div class="gallery-item__caption"><span class="gallery-item__cat">Products</span><h2 class="gallery-item__title">Handcrafted Mechanical Timepiece</h2></div>
+          </div>
+
+          <div class="gallery-item" tabindex="0" role="button" data-category="products" data-category-label="Products" data-title="Botanical Skincare Campaign" data-full="assets/images/Skincare_products_on_stone_blocks_1ea3ca1d.png">
+            <div class="gallery-item__media"><img src="assets/images/Skincare_products_on_stone_blocks_1ea3ca1d.png" alt="Skincare products on travertine stone blocks" loading="lazy"></div>
+            <div class="gallery-item__caption"><span class="gallery-item__cat">Products</span><h2 class="gallery-item__title">Botanical Skincare Campaign</h2></div>
+          </div>
+
+          <div class="gallery-item" tabindex="0" role="button" data-category="family" data-category-label="Family" data-title="Family Daylight Laughter" data-full="assets/images/Family_sharing_laughter_together_d1d69ad0.png">
+            <div class="gallery-item__media"><img class="img-pos-top" src="assets/images/Family_sharing_laughter_together_d1d69ad0.png" alt="Family sharing laughter together" loading="lazy"></div>
+            <div class="gallery-item__caption"><span class="gallery-item__cat">Family</span><h2 class="gallery-item__title">Family Daylight Laughter</h2></div>
+          </div>
+
+          <div class="gallery-item" tabindex="0" role="button" data-category="family" data-category-label="Family" data-title="Soft Sculpted Maternity Glow" data-full="assets/images/Pregnant_woman_posing_in_studio_fdff78d0.png">
+            <div class="gallery-item__media"><img class="img-pos-top" src="assets/images/Pregnant_woman_posing_in_studio_fdff78d0.png" alt="Pregnant woman posing in studio" loading="lazy"></div>
+            <div class="gallery-item__caption"><span class="gallery-item__cat">Family</span><h2 class="gallery-item__title">Soft Sculpted Maternity Glow</h2></div>
+          </div>
+
+          <div class="gallery-item" tabindex="0" role="button" data-category="family" data-category-label="Family" data-title="Gentle Newborn Daylight" data-full="assets/images/Newborn_baby_sleeping_on_blanket_b0b81a7f.png">
+            <div class="gallery-item__media"><img src="assets/images/Newborn_baby_sleeping_on_blanket_b0b81a7f.png" alt="Newborn baby sleeping on soft blanket" loading="lazy"></div>
+            <div class="gallery-item__caption"><span class="gallery-item__cat">Family</span><h2 class="gallery-item__title">Gentle Newborn Daylight</h2></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="cta-banner">
+          <div class="cta-banner__content">
+            <span class="eyebrow">Inspired?</span>
+            <h2 class="cta-banner__title">Let's Capture Your Special Moments</h2>
+            <p class="cta-banner__text">Reserve your photoshoot date or request a tailored moodboard consultation.</p>
+          </div>
+          <a href="booking.html" class="btn btn--primary">Book Your Session</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="gallery-lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Portfolio Image Viewer" aria-hidden="true">
+    <button type="button" class="lightbox__close" aria-label="Close lightbox">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M18 6L6 18M6 6l12 12"/></svg>
+    </button>
+    <div class="lightbox__dialog">
+      <div class="lightbox__stage">
+        <button type="button" class="lightbox__nav lightbox__nav--prev" aria-label="Previous image">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg>
+        </button>
+        <img class="lightbox__img" src="assets/images/Bride_standing_by_manor_window_d39dfde9.png" alt="">
+        <button type="button" class="lightbox__nav lightbox__nav--next" aria-label="Next image">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg>
+        </button>
+      </div>
+      <div class="lightbox__caption">
+        <div class="lightbox__meta">
+          <span class="lightbox__cat"></span>
+          <strong class="lightbox__title"></strong>
+        </div>
+        <span class="lightbox__counter"></span>
+      </div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="brand-logo"><span class="brand-mark" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3.5"/></svg></span><span>Photo Studio</span></a>
+          <p>Editorial, portrait, wedding, event, and commercial product photography crafted with intentional light.</p>
+        </div>
+        <div><h3 class="footer-heading">About</h3><ul class="footer-links"><li><a href="about.html">About Studio</a></li><li><a href="portfolio.html">Portfolio / Gallery</a></li><li><a href="packages.html">Packages &amp; Pricing</a></li><li><a href="booking.html">Book a Session</a></li></ul></div>
+        <div><h3 class="footer-heading">Services</h3><ul class="footer-links"><li><a href="services.html">All Photography Services</a></li><li><a href="wedding-photography.html">Wedding Photography</a></li><li><a href="portrait-photography.html">Portrait Photography</a></li><li><a href="event-photography.html">Event Photography</a></li><li><a href="product-photography.html">Product Photography</a></li></ul></div>
+        <div><h3 class="footer-heading">Policies &amp; Help</h3><ul class="footer-links"><li><a href="contact.html">Contact Studio</a></li><li><a href="faq.html">FAQ</a></li><li><a href="privacy-policy.html">Privacy Policy</a></li><li><a href="terms-and-conditions.html">Terms &amp; Conditions</a></li></ul></div>
+        <div><h3 class="footer-heading">Demo Contact</h3><ul class="footer-links"><li>412 Meridian Loft, Suite 3B<br>Arts District, Demo City 10014</li><li><a href="mailto:hello@photostudio-demo.example">hello@photostudio-demo.example</a></li><li><a href="tel:+15550148920">+1 (555) 014-8920</a></li></ul></div>
+      </div>
+      <div class="footer-bottom"><span>&copy; 2026 Photo Studio. Fictional Demo Portfolio Website.</span><span>Illustrative demo content &amp; pricing.</span></div>
+    </div>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Photography Services — Photo Studio</title>
+  <meta name="description" content="Explore all eleven specialized photography services offered by Photo Studio.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-logo" aria-label="Photo Studio Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <circle cx="12" cy="12" r="9"></circle><circle cx="12" cy="12" r="3.5"></circle><path d="M12 3v3M21 12h-3M12 21v-3M3 12h3"></path>
+          </svg>
+        </span>
+        <span>Photo Studio</span>
+      </a>
+      <nav class="nav-desktop" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+          <li class="nav-item"><a href="portfolio.html" class="nav-link">Portfolio</a></li>
+          <li class="nav-item nav-item--has-dropdown">
+            <button type="button" class="nav-link is-active" aria-expanded="false" aria-haspopup="true">Services
+              <svg class="nav-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 9l6 6 6-6"></path></svg>
+            </button>
+            <div class="nav-dropdown" role="menu">
+              <a href="services.html" class="is-active" role="menuitem">All Photography Services</a>
+              <div class="nav-dropdown__divider"></div>
+              <a href="wedding-photography.html" role="menuitem">Wedding Photography</a>
+              <a href="portrait-photography.html" role="menuitem">Portrait Photography</a>
+              <a href="event-photography.html" role="menuitem">Event Photography</a>
+              <a href="product-photography.html" role="menuitem">Product Photography</a>
+              <div class="nav-dropdown__divider"></div>
+              <a href="packages.html" role="menuitem">Packages &amp; Pricing</a>
+            </div>
+          </li>
+          <li class="nav-item nav-item--has-dropdown">
+            <button type="button" class="nav-link" aria-expanded="false" aria-haspopup="true">About
+              <svg class="nav-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 9l6 6 6-6"></path></svg>
+            </button>
+            <div class="nav-dropdown" role="menu">
+              <a href="about.html" role="menuitem">About Studio</a>
+              <a href="contact.html" role="menuitem">Contact</a>
+              <a href="faq.html" role="menuitem">FAQ</a>
+            </div>
+          </li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <a href="booking.html" class="btn btn--primary btn--sm">Book a Session</a>
+        <button type="button" class="menu-toggle" aria-label="Toggle mobile menu" aria-expanded="false" aria-controls="mobile-drawer">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"></path></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div id="mobile-drawer" class="mobile-drawer" aria-hidden="true">
+    <nav aria-label="Mobile Navigation">
+      <div class="mobile-nav-list">
+        <a href="index.html" class="mobile-nav-link">Home</a>
+        <a href="portfolio.html" class="mobile-nav-link">Portfolio</a>
+        <a href="services.html" class="mobile-nav-link">Photography Services</a>
+        <div class="mobile-sublinks">
+          <a href="wedding-photography.html">Wedding Photography</a>
+          <a href="portrait-photography.html">Portrait Photography</a>
+          <a href="event-photography.html">Event Photography</a>
+          <a href="product-photography.html">Product Photography</a>
+          <a href="packages.html">Packages &amp; Pricing</a>
+        </div>
+        <a href="about.html" class="mobile-nav-link">About Studio</a>
+        <a href="contact.html" class="mobile-nav-link">Contact</a>
+        <a href="faq.html" class="mobile-nav-link">FAQ</a>
+      </div>
+      <a href="booking.html" class="btn btn--primary" style="width: 100%;">Book a Session</a>
+    </nav>
+  </div>
+
+  <main id="main-content">
+    <section class="page-hero">
+      <div class="container page-hero__inner">
+        <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html">Home</a> <span>/</span> <span>Photography Services</span></nav>
+        <h1 class="page-hero__title">All Photography Services</h1>
+        <p class="page-hero__lead">Eleven dedicated photography disciplines crafted for couples, families, milestones, live gatherings, and commercial brands.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="services-grid">
+          <article class="service-card" id="wedding">
+            <div class="service-card__media"><img class="img-pos-top" src="assets/images/Bride_standing_by_manor_window_d39dfde9.png" alt="Bride standing beside an arched manor window" loading="lazy"></div>
+            <div class="service-card__body">
+              <span class="service-card__tag">Celebration</span>
+              <h2 class="service-card__title">Wedding Photography</h2>
+              <p class="service-card__desc">Full-day documentary &amp; editorial coverage with two photographers, timeline planning, and heirloom delivery.</p>
+              <div class="service-card__footer"><a href="wedding-photography.html" class="text-link">View Dedicated Page &rarr;</a><a href="booking.html?service=Wedding%20Photography">Book</a></div>
+            </div>
+          </article>
+
+          <article class="service-card" id="pre-wedding">
+            <div class="service-card__media"><img src="assets/images/Photographer_shooting_in_profess…_144fca85.png" alt="Pre-wedding stylized photography set" loading="lazy"></div>
+            <div class="service-card__body">
+              <span class="service-card__tag">Couples</span>
+              <h2 class="service-card__title">Pre-Wedding Photography</h2>
+              <p class="service-card__desc">Location-scouted engagement and pre-wedding storytelling in golden-hour outdoor or studio settings.</p>
+              <div class="service-card__footer"><a href="booking.html?service=Pre-Wedding%20Photography" class="text-link">Book Pre-Wedding &rarr;</a></div>
+            </div>
+          </article>
+
+          <article class="service-card" id="portrait">
+            <div class="service-card__media"><img class="img-pos-top" src="assets/images/Woman_posing_on_wooden_stool_2ccd9af3.png" alt="Woman posing on wooden stool in studio portrait lighting" loading="lazy"></div>
+            <div class="service-card__body">
+              <span class="service-card__tag">Studio</span>
+              <h2 class="service-card__title">Portrait Photography</h2>
+              <p class="service-card__desc">Expressive editorial portraits, artist profiles, and personal branding sessions with guided posing.</p>
+              <div class="service-card__footer"><a href="portrait-photography.html" class="text-link">View Dedicated Page &rarr;</a><a href="booking.html?service=Portrait%20Photography">Book</a></div>
+            </div>
+          </article>
+
+          <article class="service-card" id="family">
+            <div class="service-card__media"><img class="img-pos-top" src="assets/images/Family_sharing_laughter_together_d1d69ad0.png" alt="Family sharing laughter together" loading="lazy"></div>
+            <div class="service-card__body">
+              <span class="service-card__tag">Lifestyle</span>
+              <h2 class="service-card__title">Family Photography</h2>
+              <p class="service-card__desc">Warm, unhurried studio and outdoor portraits designed for multi-generational family keepsakes.</p>
+              <div class="service-card__footer"><a href="booking.html?service=Family%20Photography" class="text-link">Book Family Shoot &rarr;</a></div>
+            </div>
+          </article>
+
+          <article class="service-card" id="maternity">
+            <div class="service-card__media"><img class="img-pos-top" src="assets/images/Pregnant_woman_posing_in_studio_fdff78d0.png" alt="Pregnant woman posing in studio" loading="lazy"></div>
+            <div class="service-card__body">
+              <span class="service-card__tag">Milestone</span>
+              <h2 class="service-card__title">Maternity Photography</h2>
+              <p class="service-card__desc">Fine-art maternity portraits using soft sculpted light, silk draping, and calming studio direction.</p>
+              <div class="service-card__footer"><a href="booking.html?service=Maternity%20Photography" class="text-link">Book Maternity &rarr;</a></div>
+            </div>
+          </article>
+
+          <article class="service-card" id="newborn">
+            <div class="service-card__media"><img src="assets/images/Newborn_baby_sleeping_on_blanket_b0b81a7f.png" alt="Newborn baby sleeping on soft blanket" loading="lazy"></div>
+            <div class="service-card__body">
+              <span class="service-card__tag">Milestone</span>
+              <h2 class="service-card__title">Newborn Photography</h2>
+              <p class="service-card__desc">Temperature-controlled, baby-led studio sessions with natural fabrics and gentle daylight tones.</p>
+              <div class="service-card__footer"><a href="booking.html?service=Newborn%20Photography" class="text-link">Book Newborn &rarr;</a></div>
+            </div>
+          </article>
+
+          <article class="service-card" id="birthday">
+            <div class="service-card__media"><img src="assets/images/Friends_celebrating_birthday_at_…_5cbc9564.png" alt="Friends celebrating birthday dinner" loading="lazy"></div>
+            <div class="service-card__body">
+              <span class="service-card__tag">Events</span>
+              <h2 class="service-card__title">Birthday Photography</h2>
+              <p class="service-card__desc">Lively candid coverage of milestone birthdays, cake-cutting moments, and family gatherings.</p>
+              <div class="service-card__footer"><a href="booking.html?service=Birthday%20Photography" class="text-link">Book Birthday &rarr;</a></div>
+            </div>
+          </article>
+
+          <article class="service-card" id="event">
+            <div class="service-card__media"><img src="assets/images/Guests_mingling_at_art_gallery_568aa46a.png" alt="Guests mingling at evening art gallery" loading="lazy"></div>
+            <div class="service-card__body">
+              <span class="service-card__tag">Live</span>
+              <h2 class="service-card__title">Event Photography</h2>
+              <p class="service-card__desc">Conferences, brand launches, galas, and cultural evenings with rapid press-ready turnarounds.</p>
+              <div class="service-card__footer"><a href="event-photography.html" class="text-link">View Dedicated Page &rarr;</a><a href="booking.html?service=Event%20Photography">Book</a></div>
+            </div>
+          </article>
+
+          <article class="service-card" id="product">
+            <div class="service-card__media"><img src="assets/images/Skincare_products_on_stone_blocks_1ea3ca1d.png" alt="Skincare products on stone blocks" loading="lazy"></div>
+            <div class="service-card__body">
+              <span class="service-card__tag">Commercial</span>
+              <h2 class="service-card__title">Product Photography</h2>
+              <p class="service-card__desc">Styled tabletop campaigns, macro detail studies, and clean e-commerce product photography.</p>
+              <div class="service-card__footer"><a href="product-photography.html" class="text-link">View Dedicated Page &rarr;</a><a href="booking.html?service=Product%20Photography">Book</a></div>
+            </div>
+          </article>
+
+          <article class="service-card" id="fashion">
+            <div class="service-card__media"><img class="img-pos-top" src="assets/images/Man_posing_in_studio_portrait_37011f17.png" alt="Editorial fashion studio portrait" loading="lazy"></div>
+            <div class="service-card__body">
+              <span class="service-card__tag">Editorial</span>
+              <h2 class="service-card__title">Fashion Photography</h2>
+              <p class="service-card__desc">High-contrast editorial lookbooks, designer collections, and model portfolio development.</p>
+              <div class="service-card__footer"><a href="booking.html?service=Fashion%20Photography" class="text-link">Book Fashion &rarr;</a></div>
+            </div>
+          </article>
+
+          <article class="service-card" id="corporate">
+            <div class="service-card__media"><img class="img-pos-top" src="assets/images/Executive_standing_in_modern_office_c9fc7197.png" alt="Executive standing in modern glass office" loading="lazy"></div>
+            <div class="service-card__body">
+              <span class="service-card__tag">Business</span>
+              <h2 class="service-card__title">Corporate Photography</h2>
+              <p class="service-card__desc">On-site or studio executive headshots, team portraits, and architectural workplace storytelling.</p>
+              <div class="service-card__footer"><a href="booking.html?service=Corporate%20Photography" class="text-link">Book Corporate &rarr;</a></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--sand">
+      <div class="container">
+        <div class="cta-banner">
+          <div class="cta-banner__content">
+            <span class="eyebrow">Custom Sessions</span>
+            <h2 class="cta-banner__title">Need a Multi-Service Production?</h2>
+            <p class="cta-banner__text">Compare our illustrative packages or schedule a consultation for custom creative briefs.</p>
+          </div>
+          <div style="display:flex; gap:1rem; flex-wrap:wrap;">
+            <a href="packages.html" class="btn btn--outline-light">Compare Packages</a>
+            <a href="booking.html" class="btn btn--primary">Book a Session</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="brand-logo"><span class="brand-mark" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3.5"/></svg></span><span>Photo Studio</span></a>
+          <p>Editorial, portrait, wedding, event, and commercial product photography crafted with intentional light.</p>
+        </div>
+        <div><h3 class="footer-heading">About</h3><ul class="footer-links"><li><a href="about.html">About Studio</a></li><li><a href="portfolio.html">Portfolio / Gallery</a></li><li><a href="packages.html">Packages &amp; Pricing</a></li><li><a href="booking.html">Book a Session</a></li></ul></div>
+        <div><h3 class="footer-heading">Services</h3><ul class="footer-links"><li><a href="services.html">All Photography Services</a></li><li><a href="wedding-photography.html">Wedding Photography</a></li><li><a href="portrait-photography.html">Portrait Photography</a></li><li><a href="event-photography.html">Event Photography</a></li><li><a href="product-photography.html">Product Photography</a></li></ul></div>
+        <div><h3 class="footer-heading">Policies &amp; Help</h3><ul class="footer-links"><li><a href="contact.html">Contact Studio</a></li><li><a href="faq.html">FAQ</a></li><li><a href="privacy-policy.html">Privacy Policy</a></li><li><a href="terms-and-conditions.html">Terms &amp; Conditions</a></li></ul></div>
+        <div><h3 class="footer-heading">Demo Contact</h3><ul class="footer-links"><li>412 Meridian Loft, Suite 3B<br>Arts District, Demo City 10014</li><li><a href="mailto:hello@photostudio-demo.example">hello@photostudio-demo.example</a></li><li><a href="tel:+15550148920">+1 (555) 014-8920</a></li></ul></div>
+      </div>
+      <div class="footer-bottom"><span>&copy; 2026 Photo Studio. Fictional Demo Portfolio Website.</span><span>Illustrative demo content &amp; pricing.</span></div>
+    </div>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>
